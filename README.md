@@ -6,7 +6,7 @@ Analyzed **1.37 million consumer loans** from LendingClub to identify the key dr
 
 ## Dashboard
 
-<img width="1146" height="651" alt="output" src="https://github.com/user-attachments/assets/54a14629-7f6c-4057-afd7-508196adf465" />
+<img width="1165" height="665" alt="output" src="https://github.com/user-attachments/assets/21255236-63db-4f56-b989-3291950408f7" />
 
 ---
 
