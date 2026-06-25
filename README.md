@@ -6,9 +6,7 @@ Analyzed **1.37 million consumer loans** from LendingClub to identify the key dr
 
 ## Dashboard
 
-![Credit Risk Dashboard](outputs/dashboard_screenshot.png)
-
-
+<img width="1146" height="651" alt="output" src="https://github.com/user-attachments/assets/54a14629-7f6c-4057-afd7-508196adf465" />
 
 ---
 
